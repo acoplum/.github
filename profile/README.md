@@ -6,7 +6,7 @@ Open-source organization building deterministic, local-first guardrails and audi
 
 | Repository | What it does | Quickstart | Runtime & License |
 |---|---|---|---|
-| **[BurnFuse](https://github.com/acoplum/burnfuse)** | Local spend circuit-breaker and `.env`/secret/PII egress redactor proxy for coding agents (Anthropic, OpenAI, Gemini, local upstreams) — loop breaker, atomic hard budget caps, live TUI kill switch, and SHA-256 JSONL receipts | `npx burnfuse` | Node 20+ · Apache-2.0 + DCO |
+| **[BurnFuse](https://github.com/acoplum/burnfuse)** | Local spend circuit-breaker and `.env`/secret/PII egress redactor proxy for coding agents (Anthropic, OpenAI, Gemini, local upstreams) — loop breaker, atomic hard budget caps, live TUI kill switch, and SHA-256 JSONL receipts | `npx github:acoplum/burnfuse` | Node 20+ · Apache-2.0 + DCO |
 | **SlopVet** *(publishing soon — Wave 2)* | Deterministic (`<1s`, zero-LLM) CLI, GitHub Action (SARIF), pre-commit hook & MCP server catching AI PR slop (tautological tests, silent catches, `@ts-ignore`, synthetic prose, hidden Unicode) and stamping verifiable test-proof receipts | `uvx slopvet` *(Wave 2)* | Python 3.10+ · Apache-2.0 + DCO |
 
 ### Reference Specs & Regional/Archived Tools
