@@ -7,14 +7,14 @@ Open-source organization building deterministic, local-first guardrails and audi
 | Repository | What it does | Quickstart | Runtime & License |
 |---|---|---|---|
 | **[BurnFuse](https://github.com/acoplum/burnfuse)** | Local spend circuit-breaker and `.env`/secret/PII egress redactor proxy for coding agents (Anthropic, OpenAI, Gemini, local upstreams) — loop breaker, atomic hard budget caps, live TUI kill switch, and SHA-256 JSONL receipts | `npx github:acoplum/burnfuse` | Node 20+ · Apache-2.0 + DCO |
-| **SlopVet** *(publishing soon — Wave 2)* | Deterministic (`<1s`, zero-LLM) CLI, GitHub Action (SARIF), pre-commit hook & MCP server catching AI PR slop (tautological tests, silent catches, `@ts-ignore`, synthetic prose, hidden Unicode) and stamping verifiable test-proof receipts | `uvx slopvet` *(Wave 2)* | Python 3.10+ · Apache-2.0 + DCO |
+| **[SlopVet](https://github.com/acoplum/slopvet)** | Deterministic (`<1s`, zero-LLM) CLI, GitHub Action (SARIF), pre-commit hook & MCP server catching AI PR slop (tautological tests, silent catches, `@ts-ignore`, synthetic prose, hidden Unicode) and stamping verifiable test-proof receipts | `uses: acoplum/slopvet@v0` · `uvx --from git+https://github.com/acoplum/slopvet@v0.1.0 slopvet` | Python 3.10+ · Apache-2.0 + DCO |
 
 ### Reference Specs & Regional/Archived Tools
 
 | Repository | Scope & Status | License |
 |---|---|---|
 | **[spec-registro-decisao](https://github.com/acoplum/spec-registro-decisao)** | Reference specification: canonical JSON Schema 2020-12 format and zero-dependency Python stdlib validator (7 verifiable invariants) for automated decision records (`v0.1`) | Apache-2.0 |
-| **[fatuus](https://github.com/acoplum/fatuus)** | Regional/frozen PT-BR editorial slop detector & agentic rewriter — kept stable for PT-BR editorial use while its deterministic Layer 0 evolved into **SlopVet** *(publishing soon — Wave 2)* | Apache-2.0 |
+| **[fatuus](https://github.com/acoplum/fatuus)** | Regional/frozen PT-BR editorial slop detector & agentic rewriter — kept stable for PT-BR editorial use while its deterministic Layer 0 evolved into **[SlopVet](https://github.com/acoplum/slopvet)** | Apache-2.0 |
 
 ### Principles
 
